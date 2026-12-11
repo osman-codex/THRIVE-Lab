@@ -1,0 +1,82 @@
+npm notice run thrive-lab-website@1.0.0 npx
+npm notice run vitest run src/__tests__/publications.test.tsx --pool=forks --poolOptions.forks.singleFork=true
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mC:/Users/iddri/OneDrive/Desktop/THRIVE Lab[39m
+
+ [31m❯[39m src/__tests__/publications.test.tsx [2m([22m[2m13 tests[22m[2m | [22m[31m2 failed[39m[2m)[22m[33m 1239[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mrenders the page title[32m 121[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mrenders the scholarly outputs count[32m 37[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mrenders the filter section[32m 78[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mrenders the four category sections[32m 64[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mrenders peer-reviewed publications[32m 51[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mrenders pre-prints[32m 46[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mrenders conference presentations[32m 44[2mms[22m[39m
+[31m   [31m×[31m Publications Page[2m > [22mrenders under-review manuscripts[39m[32m 42[2mms[22m[39m
+[31m     → expected undefined to be defined[39m
+[31m   [31m×[31m Publications Page[2m > [22mshows category counts[39m[32m 57[2mms[22m[39m
+[31m     → Unable to find an element with the text: 5. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<h2[31m
+  [33mclass[31m=[32m"_categoryHeading_f1041c"[31m
+[36m>[31m
+  [0mPeer-Reviewed Publications[0m
+  [36m<span[31m
+    [33mclass[31m=[32m"_categoryCount_f1041c"[31m
+  [36m>[31m
+    [0m10[0m
+  [36m</span>[31m
+[36m</h2>[31m[39m
+   [32m✓[39m Publications Page[2m > [22mfilters publications when a tag is clicked[32m 226[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mhides empty categories when filtering[32m 130[2mms[22m[39m
+   [33m[2m✓[22m[39m Publications Page[2m > [22mresets filter when All Topics is clicked [33m 316[2mms[22m[39m
+   [32m✓[39m Publications Page[2m > [22mhas a filter group with proper ARIA[32m 26[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 2 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/__tests__/publications.test.tsx[2m > [22mPublications Page[2m > [22mrenders under-review manuscripts
+[31m[1mAssertionError[22m: expected undefined to be defined[39m
+[36m [2m❯[22m src/__tests__/publications.test.tsx:[2m81:91[22m[39m
+    [90m 79| [39m    [34mrender[39m([33m<[39m[33mPublicationsPage[39m [33m/[39m[33m>[39m)[33m;[39m
+    [90m 80| [39m    [35mconst[39m section [33m=[39m [34mgetCategorySection[39m([36m/In Press & Under Review/[39m)[33m;[39m
+    [90m 81| [39m    expect(getPubTitleInSection(section, /Youth-Generated Digital Enga…
+    [90m   | [39m                                                                                          [31m^[39m
+    [90m 82| [39m    expect(getPubTitleInSection(section, /Autonomy Support, Medical Mi…
+    [90m 83| [39m    expect(getPubTitleInSection(section, /We Are Not Taught/)).toBeDef…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/__tests__/publications.test.tsx[2m > [22mPublications Page[2m > [22mshows category counts
+[31m[1mTestingLibraryElementError[22m: Unable to find an element with the text: 5. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<h2[31m
+  [33mclass[31m=[32m"_categoryHeading_f1041c"[31m
+[36m>[31m
+  [0mPeer-Reviewed Publications[0m
+  [36m<span[31m
+    [33mclass[31m=[32m"_categoryCount_f1041c"[31m
+  [36m>[31m
+    [0m10[0m
+  [36m</span>[31m
+[36m</h2>[31m[39m
+[90m [2m❯[22m Object.getElementError node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/__tests__/publications.test.tsx:[2m91:40[22m[39m
+    [90m 89| [39m      name[33m:[39m [36m/Peer-Reviewed Publications/[39m[33m,[39m
+    [90m 90| [39m    })[33m;[39m
+    [90m 91| [39m    expect(within(peerReviewedHeading).getByText('5')).toBeInTheDocume…
+    [90m   | [39m                                       [31m^[39m
+    [90m 92| [39m    const preprintHeading = screen.getByRole('heading', { name: /Pre-p…
+    [90m 93| [39m    [34mexpect[39m([34mwithin[39m(preprintHeading)[33m.[39m[34mgetByText[39m([32m'3'[39m))[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m11 passed[39m[22m[90m (13)[39m
+[2m   Start at [22m 12:38:36
+[2m   Duration [22m 6.68s[2m (transform 481ms, setup 492ms, collect 1.55s, tests 1.24s, environment 2.73s, prepare 351ms)[22m
+

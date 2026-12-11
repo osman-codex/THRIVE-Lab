@@ -1,0 +1,34 @@
+npm notice run thrive-lab-website@1.0.0 npx
+npm notice run vitest run --pool=forks --poolOptions.forks.maxForks=2
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mC:/Users/iddri/OneDrive/Desktop/THRIVE Lab[39m
+
+ [32m✓[39m src/__tests__/MemberCard.test.tsx [2m([22m[2m11 tests[22m[2m)[22m[32m 114[2mms[22m[39m
+ [32m✓[39m src/__tests__/home.test.tsx [2m([22m[2m12 tests[22m[2m)[22m[33m 876[2mms[22m[39m
+ [32m✓[39m src/__tests__/contact.test.tsx [2m([22m[2m11 tests[22m[2m)[22m[33m 321[2mms[22m[39m
+ [32m✓[39m src/__tests__/team.test.tsx [2m([22m[2m15 tests[22m[2m)[22m[33m 403[2mms[22m[39m
+ [32m✓[39m src/__tests__/Footer.test.tsx [2m([22m[2m10 tests[22m[2m)[22m[32m 225[2mms[22m[39m
+ [32m✓[39m src/__tests__/NewsCard.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[32m 137[2mms[22m[39m
+ [32m✓[39m src/__tests__/ResearchCard.test.tsx [2m([22m[2m9 tests[22m[2m)[22m[32m 79[2mms[22m[39m
+ [32m✓[39m src/__tests__/PublicationCard.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[32m 244[2mms[22m[39m
+ [32m✓[39m src/__tests__/news.test.tsx [2m([22m[2m12 tests[22m[2m)[22m[33m 518[2mms[22m[39m
+ [32m✓[39m src/__tests__/projects.test.tsx [2m([22m[2m10 tests[22m[2m)[22m[33m 525[2mms[22m[39m
+ [32m✓[39m src/__tests__/Header.test.tsx [2m([22m[2m9 tests[22m[2m)[22m[33m 412[2mms[22m[39m
+ [32m✓[39m src/__tests__/SocialLinks.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[32m 71[2mms[22m[39m
+ [32m✓[39m src/__tests__/ContactForm.test.tsx [2m([22m[2m10 tests[22m[2m)[22m[33m 2598[2mms[22m[39m
+   [33m[2m✓[22m[39m ContactForm[2m > [22mshows validation error for invalid email [33m 666[2mms[22m[39m
+   [33m[2m✓[22m[39m ContactForm[2m > [22mshows success message after successful submission [33m 792[2mms[22m[39m
+   [33m[2m✓[22m[39m ContactForm[2m > [22msubmits to endpoint when NEXT_PUBLIC_FORM_ENDPOINT is set [33m 751[2mms[22m[39m
+ [32m✓[39m src/__tests__/SectionHeading.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[32m 97[2mms[22m[39m
+ [32m✓[39m src/__tests__/MotionProvider.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[32m 113[2mms[22m[39m
+ [32m✓[39m src/__tests__/publications.test.tsx [2m([22m[2m13 tests[22m[2m)[22m[33m 3232[2mms[22m[39m
+   [33m[2m✓[22m[39m Publications Page[2m > [22mfilters publications when a tag is clicked [33m 429[2mms[22m[39m
+   [33m[2m✓[22m[39m Publications Page[2m > [22mhides empty categories when filtering [33m 356[2mms[22m[39m
+   [33m[2m✓[22m[39m Publications Page[2m > [22mresets filter when All Topics is clicked [33m 852[2mms[22m[39m
+ [32m✓[39m src/__tests__/data.test.ts [2m([22m[2m48 tests[22m[2m)[22m[32m 42[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m17 passed[39m[22m[90m (17)[39m
+[2m      Tests [22m [1m[32m202 passed[39m[22m[90m (202)[39m
+[2m   Start at [22m 12:47:36
+[2m   Duration [22m 25.86s[2m (transform 1.33s, setup 5.45s, collect 6.32s, tests 10.00s, environment 23.39s, prepare 2.42s)[22m
+

@@ -1,0 +1,15 @@
+.slides {
+  position: absolute;
+  inset: 0;
+}
+
+.slide {
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+}
+
+.slideActive {
+  opacity: 1;
+}

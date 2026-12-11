@@ -1,0 +1,30 @@
+npm notice run thrive-lab-website@1.0.0 npx
+npm notice run next dev -p 3000
+   ▲ Next.js 15.5.24
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.23.133:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.3s
+ ○ Compiling /team ...
+ ✓ Compiled /team in 4s (743 modules)
+ GET /team/ 200 in 334ms
+ GET /team/ 200 in 615ms
+ ○ Compiling /news ...
+ ✓ Compiled /news in 1248ms (721 modules)
+ GET /news/ 200 in 1699ms
+ ○ Compiling / ...
+ ✓ Compiled / in 971ms (728 modules)
+ GET / 200 in 1284ms
+ ○ Compiling /about ...
+ ✓ Compiled /about in 820ms (727 modules)
+ GET /about/ 200 in 1078ms
+ ○ Compiling /projects ...
+ ✓ Compiled /projects in 1091ms (748 modules)
+ ○ Compiling /funding ...
+ GET /projects/ 200 in 1692ms
+ ✓ Compiled /funding in 1138ms (747 modules)
+ GET /funding/ 200 in 1606ms
+ GET /team/ 200 in 235ms
+ ✓ Compiled in 345ms (432 modules)
+ GET /team/ 200 in 127ms

@@ -1,0 +1,3939 @@
+npm notice run thrive-lab-website@1.0.0 npx
+npm notice run vitest run src/__tests__/team.test.tsx --pool=forks --poolOptions.forks.singleFork=true
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mC:/Users/iddri/OneDrive/Desktop/THRIVE Lab[39m
+
+ [31m❯[39m src/__tests__/team.test.tsx [2m([22m[2m15 tests[22m[2m | [22m[31m3 failed[39m[2m)[22m[33m 1077[2mms[22m[39m
+[31m   [31m×[31m Team Page[2m > [22mrenders the page title from the brief[39m[32m 261[2mms[22m[39m
+[31m     → Unable to find an accessible element with the role "heading" and name "The THRIVE Team"
+
+Here are the accessible roles:
+
+  paragraph:
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_heroKicker_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__label"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_directorRole_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_directorBio_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__subtitle"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__label"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__subtitle"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberRole_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberInstitution_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberRole_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberInstitution_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberRole_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberInstitution_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__label"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__subtitle"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p />[31m
+
+  --------------------------------------------------
+  heading:
+
+  Name "The THRIVE Lab Team":
+  [36m<h1[31m
+    [33mclass[31m=[32m"_heroTitle_8d3064"[31m
+  [36m/>[31m
+
+  Name "Lab Director":
+  [36m<h2[31m
+    [33mclass[31m=[32m"section-heading__title"[31m
+  [36m/>[31m
+
+  Name "Gloria Aidoo-Frimpong, PhD, MPH, MA":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_directorName_8d3064"[31m
+  [36m/>[31m
+
+  Name "Meet the Lab":
+  [36m<h2[31m
+    [33mclass[31m=[32m"section-heading__title"[31m
+  [36m/>[31m
+
+  Name "Principal Investigator":
+  [36m<h2[31m
+    [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+  [36m/>[31m
+
+  Name "Dr. Gloria Aidoo-Frimpong":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Graduate Students":
+  [36m<h2[31m
+    [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+  [36m/>[31m
+
+  Name "Osman Abdul-Fatawu Iddrisu":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Lab Members":
+  [36m<h2[31m
+    [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+  [36m/>[31m
+
+  Name "Winfred Kofi Mensah":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Yaa Adutwumwaa Obeng":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Abass Tando Abubakar":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Senam Aku Biddah":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Angela":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Brian":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Dorcas Rama Adom-Odoi":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Maame Araba Oduro":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Daniel Selase Anyidoho":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Affiliates & Collaborators":
+  [36m<h2[31m
+    [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+  [36m/>[31m
+
+  Name "Ebenezer Asare":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Past Members":
+  [36m<h2[31m
+    [33mclass[31m=[32m"section-heading__title"[31m
+  [36m/>[31m
+
+  Name "Dr. Mehreen Arif":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_pastMemberName_8d3064"[31m
+  [36m/>[31m
+
+  Name "Sarah Hassan":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_pastMemberName_8d3064"[31m
+  [36m/>[31m
+
+  Name "Kento Carrera":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_pastMemberName_8d3064"[31m
+  [36m/>[31m
+
+  Name "Developing the Next Generation of Scholars":
+  [36m<h2[31m
+    [33mclass[31m=[32m"section-heading__title"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  region:
+
+  Name "Leadership Lab Director":
+  [36m<section[31m
+    [33maria-labelledby[31m=[32m"director-heading"[31m
+    [33mclass[31m=[32m"page-section"[31m
+  [36m/>[31m
+
+  Name "Meet the Lab Connect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.":
+  [36m<section[31m
+    [33maria-labelledby[31m=[32m"team-heading"[31m
+    [33mclass[31m=[32m"page-section page-section--alt"[31m
+  [36m/>[31m
+
+  Name "Lab Alumni Past Members We are grateful to these colleagues for their contributions to The THRIVE Lab during its founding years at the University at Buffalo.":
+  [36m<section[31m
+    [33maria-labelledby[31m=[32m"past-members-heading"[31m
+    [33mclass[31m=[32m"page-section"[31m
+  [36m/>[31m
+
+  Name "Training & Mentorship Developing the Next Generation of Scholars Training is embedded within The THRIVE Lab’s research enterprise. Students and emerging scholars participate in substantive scientific work while developing expertise in research design, implementation science, community-engaged methods, intervention development, analysis, dissemination, and scientific writing.":
+  [36m<section[31m
+    [33maria-labelledby[31m=[32m"training-heading"[31m
+    [33mclass[31m=[32m"page-section"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  img:
+
+  Name "Photo of Dr. Gloria Aidoo-Frimpong":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[31m
+    [33mclass[31m=[32m"_directorPhoto_8d3064"[31m
+    [33msrc[31m=[32m"/images/members/dr-aidoo-frimpong.png"[31m
+  [36m/>[31m
+
+  Name "Photo of Dr. Gloria Aidoo-Frimpong":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/dr-aidoo-frimpong.png"[31m
+  [36m/>[31m
+
+  Name "Photo of Osman Abdul-Fatawu Iddrisu":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Osman Abdul-Fatawu Iddrisu"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/osman.jpg"[31m
+  [36m/>[31m
+
+  Name "Photo of Winfred Kofi Mensah":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Winfred Kofi Mensah"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/winfred.jpg"[31m
+  [36m/>[31m
+
+  Name "Photo of Yaa Adutwumwaa Obeng":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Yaa Adutwumwaa Obeng"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/obeng.jpg"[31m
+  [36m/>[31m
+
+  Name "Photo of Dorcas Rama Adom-Odoi":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Dorcas Rama Adom-Odoi"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/dorcas.jpg"[31m
+  [36m/>[31m
+
+  Name "Photo of Maame Araba Oduro":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Maame Araba Oduro"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/maame-araba.png"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  link:
+
+  Name "ORCID":
+  [36m<a[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"https://orcid.org/0000-0002-1413-5658"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "LinkedIn":
+  [36m<a[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Learn More About Dr. Aidoo-Frimpong →":
+  [36m<a[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"/about"[31m
+  [36m/>[31m
+
+  Name "Dr. Gloria Aidoo-Frimpong's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dr. Gloria Aidoo-Frimpong's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0000-0002-1413-5658"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Dr. Gloria Aidoo-Frimpong's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dr. Gloria Aidoo-Frimpong's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Osman Abdul-Fatawu Iddrisu's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Osman Abdul-Fatawu Iddrisu's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0009-4816-7233"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Osman Abdul-Fatawu Iddrisu's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Osman Abdul-Fatawu Iddrisu's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"http://www.linkedin.com/in/osman-abdul-fatawu-iddrisu-mphil-msc-bsc-48a81334a"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Winfred Kofi Mensah's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Winfred Kofi Mensah's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0004-1184-6973"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Winfred Kofi Mensah's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Winfred Kofi Mensah's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/winfred-mensah-kofi-645080126"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Yaa Adutwumwaa Obeng's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Yaa Adutwumwaa Obeng's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0002-0465-5816"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Yaa Adutwumwaa Obeng's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Yaa Adutwumwaa Obeng's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://gh.linkedin.com/in/yaaadutwumwaa"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Abass Tando Abubakar's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Abass Tando Abubakar's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0001-5888-0237"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Abass Tando Abubakar's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Abass Tando Abubakar's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://gh.linkedin.com/in/abasabu"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Dorcas Rama Adom-Odoi's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dorcas Rama Adom-Odoi's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0005-8014-0656"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Dorcas Rama Adom-Odoi's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dorcas Rama Adom-Odoi's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/dorcasama/"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Maame Araba Oduro's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Maame Araba Oduro's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0006-6616-6320"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Maame Araba Oduro's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Maame Araba Oduro's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/maame-araba-oduro-mbchb-mph-1166a819a/"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Daniel Selase Anyidoho's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Daniel Selase Anyidoho's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://gh.linkedin.com/in/dsanyidoho"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Dr. Mehreen Arif's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dr. Mehreen Arif's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/dr-mehreen-arif-phd-mph-631b36139"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Kento Carrera's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Kento Carrera's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/kento-yoshida-carrera-257b69292"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Interested in Joining The THRIVE Lab? →":
+  [36m<a[31m
+    [33mclass[31m=[32m"btn btn--gold"[31m
+    [33mhref[31m=[32m"/contact"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  article:
+
+  Name "Profile: Dr. Gloria Aidoo-Frimpong":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Dr. Gloria Aidoo-Frimpong"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Osman Abdul-Fatawu Iddrisu":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Osman Abdul-Fatawu Iddrisu"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Winfred Kofi Mensah":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Winfred Kofi Mensah"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Yaa Adutwumwaa Obeng":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Yaa Adutwumwaa Obeng"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Abass Tando Abubakar":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Abass Tando Abubakar"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Senam Aku Biddah":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Senam Aku Biddah"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Angela":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Angela"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Brian":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Brian"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Dorcas Rama Adom-Odoi":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Dorcas Rama Adom-Odoi"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Maame Araba Oduro":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Maame Araba Oduro"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Daniel Selase Anyidoho":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Daniel Selase Anyidoho"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Ebenezer Asare":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Ebenezer Asare"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  list:
+
+  Name "":
+  [36m<ul[31m
+    [33mclass[31m=[32m"_pastMembersList_8d3064"[31m
+    [33mrole[31m=[32m"list"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  listitem:
+
+  Name "":
+  [36m<li[31m
+    [33mclass[31m=[32m"_pastMemberCard_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<li[31m
+    [33mclass[31m=[32m"_pastMemberCard_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<li[31m
+    [33mclass[31m=[32m"_pastMemberCard_8d3064"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<section[31m
+      [33mclass[31m=[32m"_hero_8d3064"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroKicker_8d3064"[31m
+        [36m>[31m
+          [0mOur People[0m
+        [36m</p>[31m
+        [36m<h1[31m
+          [33mclass[31m=[32m"_heroTitle_8d3064"[31m
+        [36m>[31m
+          [0mThe THRIVE Lab Team[0m
+        [36m</h1>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+        [36m>[31m
+          [0mThe THRIVE Lab brings together faculty, trainees, research staff, collaborators, and community partners whose collective expertise spans implementation science, health equity, community-engaged research, digital health, prevention science, and intervention development.[0m
+        [36m</p>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+        [36m>[31m
+          [0mScientific collaboration and mentorship are central to the laboratory’s work.[0m
+        [36m</p>[31m
+      [36m</div>[31m
+    [36m</section>[31m
+    [36m<section[31m
+      [33maria-labelledby[31m=[32m"director-heading"[31m
+      [33mclass[31m=[32m"page-section"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"section-heading"[31m
+          [33mid[31m=[32m"director-heading"[31m
+        [36m>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"section-heading__label"[31m
+          [36m>[31m
+            [0mLeadership[0m
+          [36m</p>[31m
+          [36m<span[31m
+            [33maria-hidden[31m=[32m"true"[31m
+            [33mclass[31m=[32m"section-heading__accent"[31m
+          [36m/>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"section-heading__title"[31m
+          [36m>[31m
+            [0mLab Director[0m
+          [36m</h2>[31m
+        [36m</div>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"_directorCard_8d3064"[31m
+          [33mdata-animate[31m=[32m"fade"[31m
+        [36m>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"_directorPhotoWrap_8d3064"[31m
+          [36m>[31m
+            [36m<img[31m
+              [33malt[31m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[31m
+              [33mclass[31m=[32m"_directorPhoto_8d3064"[31m
+              [33msrc[31m=[32m"/images/members/dr-aidoo-frimpong.png"[31m
+            [36m/>[31m
+          [36m</div>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"_directorInfo_8d3064"[31m
+          [36m>[31m
+            [36m<h3[31m
+              [33mclass[31m=[32m"_directorName_8d3064"[31m
+            [36m>[31m
+              [0mGloria Aidoo-Frimpong, PhD, MPH, MA[0m
+            [36m</h3>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorRole_8d3064"[31m
+            [36m>[31m
+              [0mFounder & Director, The THRIVE Lab @ VCU[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+            [36m>[31m
+              [0mAssistant Professor, Department of Social and Behavioral Sciences[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+            [36m>[31m
+              [0mVirginia Commonwealth University School of Public Health[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorBio_8d3064"[31m
+            [36m>[31m
+              [0mDr. Gloria Aidoo-Frimpong is the founder and director of The THRIVE Lab. She is an assistant professor in the Department of Social and Behavioural Sciences at the Virginia Commonwealth University School of Public Health. Her research focuses on global HIV prevention and care, immigrant and refugee health, health disparities, and implementation science. She earned her PhD from the University at Buffalo and an MPH and MA from Ohio University, and completed a T32 NIMH postdoctoral fellowship at the Center for Interdisciplinary Research on AIDS at Yale University.[0m
+            [36m</p>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"_directorLinks_8d3064"[31m
+            [36m>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"https://orcid.org/0000-0002-1413-5658"[31m
+                [33mrel[31m=[32m"noopener noreferrer"[31m
+                [33mtarget[31m=[32m"_blank"[31m
+              [36m>[31m
+                [0mORCID[0m
+              [36m</a>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[31m
+                [33mrel[31m=[32m"noopener noreferrer"[31m
+                [33mtarget[31m=[32m"_blank"[31m
+              [36m>[31m
+                [0mLinkedIn[0m
+              [36m</a>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"/about"[31m
+              [36m>[31m
+                [0mLearn More About Dr. Aidoo-Frimpong →[0m
+              [36m</a>[31m
+            [36m</div>[31m
+          [36m</div>[31m
+        [36m</div>[31m
+      [36m</div>[31m
+    [36m</section>[31m
+    [36m<section[31m
+      [33maria-labelledby[31m=[32m"team-heading"[31m
+      [33mclass[31m=[32m"page-section page-section--alt"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"section-heading"[31m
+          [33mid[31m=[32m"team-heading"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33maria-hidden[31m=[32m"true"[31m
+            [33mclass[31m=[32m"section-heading__accent"[31m
+          [36m/>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"section-heading__title"[31m
+          [36m>[31m
+            [0mMeet the Lab[0m
+          [36m</h2>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"section-heading__subtitle"[31m
+          [36m>[31m
+            [0mConnect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.[0m
+          [36m</p>[31m
+        [36m</div>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"_teamGroup_8d3064"[31m
+        [36m>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+          [36m>[31m
+            [0mPrincipal Investigator[0m
+          [36m</h2>[31m
+          [36m<div[31m
+            [33mclass[31m...[39m
+   [32m✓[39m Team Page[2m > [22mrenders the hero kicker and subtitle[32m 26[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mrenders the lab director section[32m 43[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mrenders the section heading[32m 17[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mrenders role group headings[32m 50[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mrenders the PI[32m 12[2mms[22m[39m
+[31m   [31m×[31m Team Page[2m > [22mrenders lab members awaiting documents[39m[32m 18[2mms[22m[39m
+[31m     → Unable to find an element with the text: Winfred Kofi Mensa. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<section[31m
+      [33mclass[31m=[32m"_hero_8d3064"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroKicker_8d3064"[31m
+        [36m>[31m
+          [0mOur People[0m
+        [36m</p>[31m
+        [36m<h1[31m
+          [33mclass[31m=[32m"_heroTitle_8d3064"[31m
+        [36m>[31m
+          [0mThe THRIVE Lab Team[0m
+        [36m</h1>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+        [36m>[31m
+          [0mThe THRIVE Lab brings together faculty, trainees, research staff, collaborators, and community partners whose collective expertise spans implementation science, health equity, community-engaged research, digital health, prevention science, and intervention development.[0m
+        [36m</p>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+        [36m>[31m
+          [0mScientific collaboration and mentorship are central to the laboratory’s work.[0m
+        [36m</p>[31m
+      [36m</div>[31m
+    [36m</section>[31m
+    [36m<section[31m
+      [33maria-labelledby[31m=[32m"director-heading"[31m
+      [33mclass[31m=[32m"page-section"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"section-heading"[31m
+          [33mid[31m=[32m"director-heading"[31m
+        [36m>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"section-heading__label"[31m
+          [36m>[31m
+            [0mLeadership[0m
+          [36m</p>[31m
+          [36m<span[31m
+            [33maria-hidden[31m=[32m"true"[31m
+            [33mclass[31m=[32m"section-heading__accent"[31m
+          [36m/>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"section-heading__title"[31m
+          [36m>[31m
+            [0mLab Director[0m
+          [36m</h2>[31m
+        [36m</div>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"_directorCard_8d3064"[31m
+          [33mdata-animate[31m=[32m"fade"[31m
+        [36m>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"_directorPhotoWrap_8d3064"[31m
+          [36m>[31m
+            [36m<img[31m
+              [33malt[31m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[31m
+              [33mclass[31m=[32m"_directorPhoto_8d3064"[31m
+              [33msrc[31m=[32m"/images/members/dr-aidoo-frimpong.png"[31m
+            [36m/>[31m
+          [36m</div>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"_directorInfo_8d3064"[31m
+          [36m>[31m
+            [36m<h3[31m
+              [33mclass[31m=[32m"_directorName_8d3064"[31m
+            [36m>[31m
+              [0mGloria Aidoo-Frimpong, PhD, MPH, MA[0m
+            [36m</h3>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorRole_8d3064"[31m
+            [36m>[31m
+              [0mFounder & Director, The THRIVE Lab @ VCU[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+            [36m>[31m
+              [0mAssistant Professor, Department of Social and Behavioral Sciences[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+            [36m>[31m
+              [0mVirginia Commonwealth University School of Public Health[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorBio_8d3064"[31m
+            [36m>[31m
+              [0mDr. Gloria Aidoo-Frimpong is the founder and director of The THRIVE Lab. She is an assistant professor in the Department of Social and Behavioural Sciences at the Virginia Commonwealth University School of Public Health. Her research focuses on global HIV prevention and care, immigrant and refugee health, health disparities, and implementation science. She earned her PhD from the University at Buffalo and an MPH and MA from Ohio University, and completed a T32 NIMH postdoctoral fellowship at the Center for Interdisciplinary Research on AIDS at Yale University.[0m
+            [36m</p>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"_directorLinks_8d3064"[31m
+            [36m>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"https://orcid.org/0000-0002-1413-5658"[31m
+                [33mrel[31m=[32m"noopener noreferrer"[31m
+                [33mtarget[31m=[32m"_blank"[31m
+              [36m>[31m
+                [0mORCID[0m
+              [36m</a>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[31m
+                [33mrel[31m=[32m"noopener noreferrer"[31m
+                [33mtarget[31m=[32m"_blank"[31m
+              [36m>[31m
+                [0mLinkedIn[0m
+              [36m</a>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"/about"[31m
+              [36m>[31m
+                [0mLearn More About Dr. Aidoo-Frimpong →[0m
+              [36m</a>[31m
+            [36m</div>[31m
+          [36m</div>[31m
+        [36m</div>[31m
+      [36m</div>[31m
+    [36m</section>[31m
+    [36m<section[31m
+      [33maria-labelledby[31m=[32m"team-heading"[31m
+      [33mclass[31m=[32m"page-section page-section--alt"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"section-heading"[31m
+          [33mid[31m=[32m"team-heading"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33maria-hidden[31m=[32m"true"[31m
+            [33mclass[31m=[32m"section-heading__accent"[31m
+          [36m/>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"section-heading__title"[31m
+          [36m>[31m
+            [0mMeet the Lab[0m
+          [36m</h2>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"section-heading__subtitle"[31m
+          [36m>[31m
+            [0mConnect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.[0m
+          [36m</p>[31m
+        [36m</div>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"_teamGroup_8d3064"[31m
+        [36m>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+          [36m>[31m
+            [0mPrincipal Investigator[0m
+          [36m</h2>[31m
+          [36m<div[31m
+            [33mclass[31m...[39m
+   [32m✓[39m Team Page[2m > [22mkeeps removed members off the roster[32m 15[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mlists Daniel Selase Anyidoho as a lab member (RA)[32m 17[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mrenders collaborators without the WAAF affiliation[32m 26[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mrenders the graduate students[32m 17[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mrenders ORCID and LinkedIn profile links for members who have them[32m 26[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mnever shows personal email addresses or mailto links[32m 32[2mms[22m[39m
+   [32m✓[39m Team Page[2m > [22mdirects contact inquiries to the contact form[32m 11[2mms[22m[39m
+[31m   [31m×[31m Team Page[2m > [22mrenders the training and mentorship section[39m[33m 504[2mms[22m[39m
+[31m     → Unable to find an accessible element with the role "link" and name "Interested in Joining THRIVE? →"
+
+Here are the accessible roles:
+
+  paragraph:
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_heroKicker_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__label"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_directorRole_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_directorBio_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__subtitle"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_title_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_bio_5d1644"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__label"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__subtitle"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberRole_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberInstitution_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberRole_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberInstitution_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberRole_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"_pastMemberInstitution_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__label"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p[31m
+    [33mclass[31m=[32m"section-heading__subtitle"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<p />[31m
+
+  --------------------------------------------------
+  heading:
+
+  Name "The THRIVE Lab Team":
+  [36m<h1[31m
+    [33mclass[31m=[32m"_heroTitle_8d3064"[31m
+  [36m/>[31m
+
+  Name "Lab Director":
+  [36m<h2[31m
+    [33mclass[31m=[32m"section-heading__title"[31m
+  [36m/>[31m
+
+  Name "Gloria Aidoo-Frimpong, PhD, MPH, MA":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_directorName_8d3064"[31m
+  [36m/>[31m
+
+  Name "Meet the Lab":
+  [36m<h2[31m
+    [33mclass[31m=[32m"section-heading__title"[31m
+  [36m/>[31m
+
+  Name "Principal Investigator":
+  [36m<h2[31m
+    [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+  [36m/>[31m
+
+  Name "Dr. Gloria Aidoo-Frimpong":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Graduate Students":
+  [36m<h2[31m
+    [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+  [36m/>[31m
+
+  Name "Osman Abdul-Fatawu Iddrisu":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Lab Members":
+  [36m<h2[31m
+    [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+  [36m/>[31m
+
+  Name "Winfred Kofi Mensah":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Yaa Adutwumwaa Obeng":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Abass Tando Abubakar":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Senam Aku Biddah":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Angela":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Brian":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Dorcas Rama Adom-Odoi":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Maame Araba Oduro":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Daniel Selase Anyidoho":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Affiliates & Collaborators":
+  [36m<h2[31m
+    [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+  [36m/>[31m
+
+  Name "Ebenezer Asare":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_name_5d1644"[31m
+  [36m/>[31m
+
+  Name "Past Members":
+  [36m<h2[31m
+    [33mclass[31m=[32m"section-heading__title"[31m
+  [36m/>[31m
+
+  Name "Dr. Mehreen Arif":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_pastMemberName_8d3064"[31m
+  [36m/>[31m
+
+  Name "Sarah Hassan":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_pastMemberName_8d3064"[31m
+  [36m/>[31m
+
+  Name "Kento Carrera":
+  [36m<h3[31m
+    [33mclass[31m=[32m"_pastMemberName_8d3064"[31m
+  [36m/>[31m
+
+  Name "Developing the Next Generation of Scholars":
+  [36m<h2[31m
+    [33mclass[31m=[32m"section-heading__title"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  region:
+
+  Name "Leadership Lab Director":
+  [36m<section[31m
+    [33maria-labelledby[31m=[32m"director-heading"[31m
+    [33mclass[31m=[32m"page-section"[31m
+  [36m/>[31m
+
+  Name "Meet the Lab Connect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.":
+  [36m<section[31m
+    [33maria-labelledby[31m=[32m"team-heading"[31m
+    [33mclass[31m=[32m"page-section page-section--alt"[31m
+  [36m/>[31m
+
+  Name "Lab Alumni Past Members We are grateful to these colleagues for their contributions to The THRIVE Lab during its founding years at the University at Buffalo.":
+  [36m<section[31m
+    [33maria-labelledby[31m=[32m"past-members-heading"[31m
+    [33mclass[31m=[32m"page-section"[31m
+  [36m/>[31m
+
+  Name "Training & Mentorship Developing the Next Generation of Scholars Training is embedded within The THRIVE Lab’s research enterprise. Students and emerging scholars participate in substantive scientific work while developing expertise in research design, implementation science, community-engaged methods, intervention development, analysis, dissemination, and scientific writing.":
+  [36m<section[31m
+    [33maria-labelledby[31m=[32m"training-heading"[31m
+    [33mclass[31m=[32m"page-section"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  img:
+
+  Name "Photo of Dr. Gloria Aidoo-Frimpong":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[31m
+    [33mclass[31m=[32m"_directorPhoto_8d3064"[31m
+    [33msrc[31m=[32m"/images/members/dr-aidoo-frimpong.png"[31m
+  [36m/>[31m
+
+  Name "Photo of Dr. Gloria Aidoo-Frimpong":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/dr-aidoo-frimpong.png"[31m
+  [36m/>[31m
+
+  Name "Photo of Osman Abdul-Fatawu Iddrisu":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Osman Abdul-Fatawu Iddrisu"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/osman.jpg"[31m
+  [36m/>[31m
+
+  Name "Photo of Winfred Kofi Mensah":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Winfred Kofi Mensah"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/winfred.jpg"[31m
+  [36m/>[31m
+
+  Name "Photo of Yaa Adutwumwaa Obeng":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Yaa Adutwumwaa Obeng"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/obeng.jpg"[31m
+  [36m/>[31m
+
+  Name "Photo of Dorcas Rama Adom-Odoi":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Dorcas Rama Adom-Odoi"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/dorcas.jpg"[31m
+  [36m/>[31m
+
+  Name "Photo of Maame Araba Oduro":
+  [36m<img[31m
+    [33malt[31m=[32m"Photo of Maame Araba Oduro"[31m
+    [33mclass[31m=[32m"_photo_5d1644"[31m
+    [33msrc[31m=[32m"/images/members/maame-araba.png"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  link:
+
+  Name "ORCID":
+  [36m<a[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"https://orcid.org/0000-0002-1413-5658"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "LinkedIn":
+  [36m<a[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Learn More About Dr. Aidoo-Frimpong →":
+  [36m<a[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"/about"[31m
+  [36m/>[31m
+
+  Name "Dr. Gloria Aidoo-Frimpong's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dr. Gloria Aidoo-Frimpong's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0000-0002-1413-5658"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Dr. Gloria Aidoo-Frimpong's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dr. Gloria Aidoo-Frimpong's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Osman Abdul-Fatawu Iddrisu's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Osman Abdul-Fatawu Iddrisu's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0009-4816-7233"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Osman Abdul-Fatawu Iddrisu's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Osman Abdul-Fatawu Iddrisu's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"http://www.linkedin.com/in/osman-abdul-fatawu-iddrisu-mphil-msc-bsc-48a81334a"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Winfred Kofi Mensah's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Winfred Kofi Mensah's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0004-1184-6973"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Winfred Kofi Mensah's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Winfred Kofi Mensah's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/winfred-mensah-kofi-645080126"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Yaa Adutwumwaa Obeng's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Yaa Adutwumwaa Obeng's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0002-0465-5816"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Yaa Adutwumwaa Obeng's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Yaa Adutwumwaa Obeng's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://gh.linkedin.com/in/yaaadutwumwaa"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Abass Tando Abubakar's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Abass Tando Abubakar's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0001-5888-0237"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Abass Tando Abubakar's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Abass Tando Abubakar's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://gh.linkedin.com/in/abasabu"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Dorcas Rama Adom-Odoi's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dorcas Rama Adom-Odoi's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0005-8014-0656"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Dorcas Rama Adom-Odoi's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dorcas Rama Adom-Odoi's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/dorcasama/"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Maame Araba Oduro's ORCID profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Maame Araba Oduro's ORCID profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://orcid.org/0009-0006-6616-6320"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Maame Araba Oduro's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Maame Araba Oduro's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/maame-araba-oduro-mbchb-mph-1166a819a/"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Daniel Selase Anyidoho's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Daniel Selase Anyidoho's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"_link_5d1644"[31m
+    [33mhref[31m=[32m"https://gh.linkedin.com/in/dsanyidoho"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Dr. Mehreen Arif's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Dr. Mehreen Arif's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/dr-mehreen-arif-phd-mph-631b36139"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Kento Carrera's LinkedIn profile (opens in new tab)":
+  [36m<a[31m
+    [33maria-label[31m=[32m"Kento Carrera's LinkedIn profile (opens in new tab)"[31m
+    [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+    [33mhref[31m=[32m"https://www.linkedin.com/in/kento-yoshida-carrera-257b69292"[31m
+    [33mrel[31m=[32m"noopener noreferrer"[31m
+    [33mtarget[31m=[32m"_blank"[31m
+  [36m/>[31m
+
+  Name "Interested in Joining The THRIVE Lab? →":
+  [36m<a[31m
+    [33mclass[31m=[32m"btn btn--gold"[31m
+    [33mhref[31m=[32m"/contact"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  article:
+
+  Name "Profile: Dr. Gloria Aidoo-Frimpong":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Dr. Gloria Aidoo-Frimpong"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Osman Abdul-Fatawu Iddrisu":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Osman Abdul-Fatawu Iddrisu"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Winfred Kofi Mensah":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Winfred Kofi Mensah"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Yaa Adutwumwaa Obeng":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Yaa Adutwumwaa Obeng"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Abass Tando Abubakar":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Abass Tando Abubakar"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Senam Aku Biddah":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Senam Aku Biddah"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Angela":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Angela"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Brian":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Brian"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Dorcas Rama Adom-Odoi":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Dorcas Rama Adom-Odoi"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Maame Araba Oduro":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Maame Araba Oduro"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Daniel Selase Anyidoho":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Daniel Selase Anyidoho"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  Name "Profile: Ebenezer Asare":
+  [36m<article[31m
+    [33maria-label[31m=[32m"Profile: Ebenezer Asare"[31m
+    [33mclass[31m=[32m"_card_5d1644"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  list:
+
+  Name "":
+  [36m<ul[31m
+    [33mclass[31m=[32m"_pastMembersList_8d3064"[31m
+    [33mrole[31m=[32m"list"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+  listitem:
+
+  Name "":
+  [36m<li[31m
+    [33mclass[31m=[32m"_pastMemberCard_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<li[31m
+    [33mclass[31m=[32m"_pastMemberCard_8d3064"[31m
+  [36m/>[31m
+
+  Name "":
+  [36m<li[31m
+    [33mclass[31m=[32m"_pastMemberCard_8d3064"[31m
+  [36m/>[31m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<section[31m
+      [33mclass[31m=[32m"_hero_8d3064"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroKicker_8d3064"[31m
+        [36m>[31m
+          [0mOur People[0m
+        [36m</p>[31m
+        [36m<h1[31m
+          [33mclass[31m=[32m"_heroTitle_8d3064"[31m
+        [36m>[31m
+          [0mThe THRIVE Lab Team[0m
+        [36m</h1>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+        [36m>[31m
+          [0mThe THRIVE Lab brings together faculty, trainees, research staff, collaborators, and community partners whose collective expertise spans implementation science, health equity, community-engaged research, digital health, prevention science, and intervention development.[0m
+        [36m</p>[31m
+        [36m<p[31m
+          [33mclass[31m=[32m"_heroSubtitle_8d3064"[31m
+        [36m>[31m
+          [0mScientific collaboration and mentorship are central to the laboratory’s work.[0m
+        [36m</p>[31m
+      [36m</div>[31m
+    [36m</section>[31m
+    [36m<section[31m
+      [33maria-labelledby[31m=[32m"director-heading"[31m
+      [33mclass[31m=[32m"page-section"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"section-heading"[31m
+          [33mid[31m=[32m"director-heading"[31m
+        [36m>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"section-heading__label"[31m
+          [36m>[31m
+            [0mLeadership[0m
+          [36m</p>[31m
+          [36m<span[31m
+            [33maria-hidden[31m=[32m"true"[31m
+            [33mclass[31m=[32m"section-heading__accent"[31m
+          [36m/>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"section-heading__title"[31m
+          [36m>[31m
+            [0mLab Director[0m
+          [36m</h2>[31m
+        [36m</div>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"_directorCard_8d3064"[31m
+          [33mdata-animate[31m=[32m"fade"[31m
+        [36m>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"_directorPhotoWrap_8d3064"[31m
+          [36m>[31m
+            [36m<img[31m
+              [33malt[31m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[31m
+              [33mclass[31m=[32m"_directorPhoto_8d3064"[31m
+              [33msrc[31m=[32m"/images/members/dr-aidoo-frimpong.png"[31m
+            [36m/>[31m
+          [36m</div>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"_directorInfo_8d3064"[31m
+          [36m>[31m
+            [36m<h3[31m
+              [33mclass[31m=[32m"_directorName_8d3064"[31m
+            [36m>[31m
+              [0mGloria Aidoo-Frimpong, PhD, MPH, MA[0m
+            [36m</h3>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorRole_8d3064"[31m
+            [36m>[31m
+              [0mFounder & Director, The THRIVE Lab @ VCU[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+            [36m>[31m
+              [0mAssistant Professor, Department of Social and Behavioral Sciences[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorAffiliation_8d3064"[31m
+            [36m>[31m
+              [0mVirginia Commonwealth University School of Public Health[0m
+            [36m</p>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"_directorBio_8d3064"[31m
+            [36m>[31m
+              [0mDr. Gloria Aidoo-Frimpong is the founder and director of The THRIVE Lab. She is an assistant professor in the Department of Social and Behavioural Sciences at the Virginia Commonwealth University School of Public Health. Her research focuses on global HIV prevention and care, immigrant and refugee health, health disparities, and implementation science. She earned her PhD from the University at Buffalo and an MPH and MA from Ohio University, and completed a T32 NIMH postdoctoral fellowship at the Center for Interdisciplinary Research on AIDS at Yale University.[0m
+            [36m</p>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"_directorLinks_8d3064"[31m
+            [36m>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"https://orcid.org/0000-0002-1413-5658"[31m
+                [33mrel[31m=[32m"noopener noreferrer"[31m
+                [33mtarget[31m=[32m"_blank"[31m
+              [36m>[31m
+                [0mORCID[0m
+              [36m</a>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[31m
+                [33mrel[31m=[32m"noopener noreferrer"[31m
+                [33mtarget[31m=[32m"_blank"[31m
+              [36m>[31m
+                [0mLinkedIn[0m
+              [36m</a>[31m
+              [36m<a[31m
+                [33mclass[31m=[32m"btn btn--ghost btn--small"[31m
+                [33mhref[31m=[32m"/about"[31m
+              [36m>[31m
+                [0mLearn More About Dr. Aidoo-Frimpong →[0m
+              [36m</a>[31m
+            [36m</div>[31m
+          [36m</div>[31m
+        [36m</div>[31m
+      [36m</div>[31m
+    [36m</section>[31m
+    [36m<section[31m
+      [33maria-labelledby[31m=[32m"team-heading"[31m
+      [33mclass[31m=[32m"page-section page-section--alt"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"container"[31m
+      [36m>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"section-heading"[31m
+          [33mid[31m=[32m"team-heading"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33maria-hidden[31m=[32m"true"[31m
+            [33mclass[31m=[32m"section-heading__accent"[31m
+          [36m/>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"section-heading__title"[31m
+          [36m>[31m
+            [0mMeet the Lab[0m
+          [36m</h2>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"section-heading__subtitle"[31m
+          [36m>[31m
+            [0mConnect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.[0m
+          [36m</p>[31m
+        [36m</div>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"_teamGroup_8d3064"[31m
+        [36m>[31m
+          [36m<h2[31m
+            [33mclass[31m=[32m"_roleLabel_8d3064"[31m
+          [36m>[31m
+            [0mPrincipal Investigator[0m
+          [36m</h2>[31m
+          [36m<div[31m
+            [33mclass[31m...[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 3 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/__tests__/team.test.tsx[2m > [22mTeam Page[2m > [22mrenders the page title from the brief
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find an accessible element with the role "heading" and name "The THRIVE Team"
+
+Here are the accessible roles:
+
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_heroKicker_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__label"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_directorRole_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_directorBio_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__subtitle"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__label"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__subtitle"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberRole_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberInstitution_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberRole_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberInstitution_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberRole_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberInstitution_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__label"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__subtitle"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "The THRIVE Lab Team":
+  [36m<h1[39m
+    [33mclass[39m=[32m"_heroTitle_8d3064"[39m
+  [36m/>[39m
+
+  Name "Lab Director":
+  [36m<h2[39m
+    [33mclass[39m=[32m"section-heading__title"[39m
+  [36m/>[39m
+
+  Name "Gloria Aidoo-Frimpong, PhD, MPH, MA":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_directorName_8d3064"[39m
+  [36m/>[39m
+
+  Name "Meet the Lab":
+  [36m<h2[39m
+    [33mclass[39m=[32m"section-heading__title"[39m
+  [36m/>[39m
+
+  Name "Principal Investigator":
+  [36m<h2[39m
+    [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+  [36m/>[39m
+
+  Name "Dr. Gloria Aidoo-Frimpong":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Graduate Students":
+  [36m<h2[39m
+    [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+  [36m/>[39m
+
+  Name "Osman Abdul-Fatawu Iddrisu":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Lab Members":
+  [36m<h2[39m
+    [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+  [36m/>[39m
+
+  Name "Winfred Kofi Mensah":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Yaa Adutwumwaa Obeng":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Abass Tando Abubakar":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Senam Aku Biddah":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Angela":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Brian":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Dorcas Rama Adom-Odoi":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Maame Araba Oduro":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Daniel Selase Anyidoho":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Affiliates & Collaborators":
+  [36m<h2[39m
+    [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+  [36m/>[39m
+
+  Name "Ebenezer Asare":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Past Members":
+  [36m<h2[39m
+    [33mclass[39m=[32m"section-heading__title"[39m
+  [36m/>[39m
+
+  Name "Dr. Mehreen Arif":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_pastMemberName_8d3064"[39m
+  [36m/>[39m
+
+  Name "Sarah Hassan":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_pastMemberName_8d3064"[39m
+  [36m/>[39m
+
+  Name "Kento Carrera":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_pastMemberName_8d3064"[39m
+  [36m/>[39m
+
+  Name "Developing the Next Generation of Scholars":
+  [36m<h2[39m
+    [33mclass[39m=[32m"section-heading__title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Leadership Lab Director":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"director-heading"[39m
+    [33mclass[39m=[32m"page-section"[39m
+  [36m/>[39m
+
+  Name "Meet the Lab Connect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"team-heading"[39m
+    [33mclass[39m=[32m"page-section page-section--alt"[39m
+  [36m/>[39m
+
+  Name "Lab Alumni Past Members We are grateful to these colleagues for their contributions to The THRIVE Lab during its founding years at the University at Buffalo.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"past-members-heading"[39m
+    [33mclass[39m=[32m"page-section"[39m
+  [36m/>[39m
+
+  Name "Training & Mentorship Developing the Next Generation of Scholars Training is embedded within The THRIVE Lab’s research enterprise. Students and emerging scholars participate in substantive scientific work while developing expertise in research design, implementation science, community-engaged methods, intervention development, analysis, dissemination, and scientific writing.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"training-heading"[39m
+    [33mclass[39m=[32m"page-section"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  img:
+
+  Name "Photo of Dr. Gloria Aidoo-Frimpong":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[39m
+    [33mclass[39m=[32m"_directorPhoto_8d3064"[39m
+    [33msrc[39m=[32m"/images/members/dr-aidoo-frimpong.png"[39m
+  [36m/>[39m
+
+  Name "Photo of Dr. Gloria Aidoo-Frimpong":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/dr-aidoo-frimpong.png"[39m
+  [36m/>[39m
+
+  Name "Photo of Osman Abdul-Fatawu Iddrisu":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Osman Abdul-Fatawu Iddrisu"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/osman.jpg"[39m
+  [36m/>[39m
+
+  Name "Photo of Winfred Kofi Mensah":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Winfred Kofi Mensah"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/winfred.jpg"[39m
+  [36m/>[39m
+
+  Name "Photo of Yaa Adutwumwaa Obeng":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Yaa Adutwumwaa Obeng"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/obeng.jpg"[39m
+  [36m/>[39m
+
+  Name "Photo of Dorcas Rama Adom-Odoi":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Dorcas Rama Adom-Odoi"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/dorcas.jpg"[39m
+  [36m/>[39m
+
+  Name "Photo of Maame Araba Oduro":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Maame Araba Oduro"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/maame-araba.png"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "ORCID":
+  [36m<a[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"https://orcid.org/0000-0002-1413-5658"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "LinkedIn":
+  [36m<a[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Learn More About Dr. Aidoo-Frimpong →":
+  [36m<a[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"/about"[39m
+  [36m/>[39m
+
+  Name "Dr. Gloria Aidoo-Frimpong's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dr. Gloria Aidoo-Frimpong's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0000-0002-1413-5658"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Dr. Gloria Aidoo-Frimpong's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dr. Gloria Aidoo-Frimpong's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Osman Abdul-Fatawu Iddrisu's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Osman Abdul-Fatawu Iddrisu's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0009-4816-7233"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Osman Abdul-Fatawu Iddrisu's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Osman Abdul-Fatawu Iddrisu's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"http://www.linkedin.com/in/osman-abdul-fatawu-iddrisu-mphil-msc-bsc-48a81334a"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Winfred Kofi Mensah's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Winfred Kofi Mensah's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0004-1184-6973"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Winfred Kofi Mensah's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Winfred Kofi Mensah's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/winfred-mensah-kofi-645080126"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Yaa Adutwumwaa Obeng's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Yaa Adutwumwaa Obeng's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0002-0465-5816"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Yaa Adutwumwaa Obeng's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Yaa Adutwumwaa Obeng's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://gh.linkedin.com/in/yaaadutwumwaa"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Abass Tando Abubakar's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Abass Tando Abubakar's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0001-5888-0237"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Abass Tando Abubakar's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Abass Tando Abubakar's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://gh.linkedin.com/in/abasabu"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Dorcas Rama Adom-Odoi's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dorcas Rama Adom-Odoi's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0005-8014-0656"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Dorcas Rama Adom-Odoi's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dorcas Rama Adom-Odoi's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/dorcasama/"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Maame Araba Oduro's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Maame Araba Oduro's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0006-6616-6320"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Maame Araba Oduro's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Maame Araba Oduro's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/maame-araba-oduro-mbchb-mph-1166a819a/"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Daniel Selase Anyidoho's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Daniel Selase Anyidoho's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://gh.linkedin.com/in/dsanyidoho"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Dr. Mehreen Arif's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dr. Mehreen Arif's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/dr-mehreen-arif-phd-mph-631b36139"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Kento Carrera's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Kento Carrera's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/kento-yoshida-carrera-257b69292"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Interested in Joining The THRIVE Lab? →":
+  [36m<a[39m
+    [33mclass[39m=[32m"btn btn--gold"[39m
+    [33mhref[39m=[32m"/contact"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  article:
+
+  Name "Profile: Dr. Gloria Aidoo-Frimpong":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Dr. Gloria Aidoo-Frimpong"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Osman Abdul-Fatawu Iddrisu":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Osman Abdul-Fatawu Iddrisu"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Winfred Kofi Mensah":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Winfred Kofi Mensah"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Yaa Adutwumwaa Obeng":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Yaa Adutwumwaa Obeng"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Abass Tando Abubakar":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Abass Tando Abubakar"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Senam Aku Biddah":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Senam Aku Biddah"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Angela":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Angela"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Brian":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Brian"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Dorcas Rama Adom-Odoi":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Dorcas Rama Adom-Odoi"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Maame Araba Oduro":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Maame Araba Oduro"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Daniel Selase Anyidoho":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Daniel Selase Anyidoho"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Ebenezer Asare":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Ebenezer Asare"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  list:
+
+  Name "":
+  [36m<ul[39m
+    [33mclass[39m=[32m"_pastMembersList_8d3064"[39m
+    [33mrole[39m=[32m"list"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  listitem:
+
+  Name "":
+  [36m<li[39m
+    [33mclass[39m=[32m"_pastMemberCard_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<li[39m
+    [33mclass[39m=[32m"_pastMemberCard_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<li[39m
+    [33mclass[39m=[32m"_pastMemberCard_8d3064"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"_hero_8d3064"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroKicker_8d3064"[39m
+        [36m>[39m
+          [0mOur People[0m
+        [36m</p>[39m
+        [36m<h1[39m
+          [33mclass[39m=[32m"_heroTitle_8d3064"[39m
+        [36m>[39m
+          [0mThe THRIVE Lab Team[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+        [36m>[39m
+          [0mThe THRIVE Lab brings together faculty, trainees, research staff, collaborators, and community partners whose collective expertise spans implementation science, health equity, community-engaged research, digital health, prevention science, and intervention development.[0m
+        [36m</p>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+        [36m>[39m
+          [0mScientific collaboration and mentorship are central to the laboratory’s work.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+    [36m<section[39m
+      [33maria-labelledby[39m=[32m"director-heading"[39m
+      [33mclass[39m=[32m"page-section"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"section-heading"[39m
+          [33mid[39m=[32m"director-heading"[39m
+        [36m>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"section-heading__label"[39m
+          [36m>[39m
+            [0mLeadership[0m
+          [36m</p>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"section-heading__accent"[39m
+          [36m/>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"section-heading__title"[39m
+          [36m>[39m
+            [0mLab Director[0m
+          [36m</h2>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_directorCard_8d3064"[39m
+          [33mdata-animate[39m=[32m"fade"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_directorPhotoWrap_8d3064"[39m
+          [36m>[39m
+            [36m<img[39m
+              [33malt[39m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[39m
+              [33mclass[39m=[32m"_directorPhoto_8d3064"[39m
+              [33msrc[39m=[32m"/images/members/dr-aidoo-frimpong.png"[39m
+            [36m/>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_directorInfo_8d3064"[39m
+          [36m>[39m
+            [36m<h3[39m
+              [33mclass[39m=[32m"_directorName_8d3064"[39m
+            [36m>[39m
+              [0mGloria Aidoo-Frimpong, PhD, MPH, MA[0m
+            [36m</h3>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorRole_8d3064"[39m
+            [36m>[39m
+              [0mFounder & Director, The THRIVE Lab @ VCU[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+            [36m>[39m
+              [0mAssistant Professor, Department of Social and Behavioral Sciences[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+            [36m>[39m
+              [0mVirginia Commonwealth University School of Public Health[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorBio_8d3064"[39m
+            [36m>[39m
+              [0mDr. Gloria Aidoo-Frimpong is the founder and director of The THRIVE Lab. She is an assistant professor in the Department of Social and Behavioural Sciences at the Virginia Commonwealth University School of Public Health. Her research focuses on global HIV prevention and care, immigrant and refugee health, health disparities, and implementation science. She earned her PhD from the University at Buffalo and an MPH and MA from Ohio University, and completed a T32 NIMH postdoctoral fellowship at the Center for Interdisciplinary Research on AIDS at Yale University.[0m
+            [36m</p>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_directorLinks_8d3064"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"https://orcid.org/0000-0002-1413-5658"[39m
+                [33mrel[39m=[32m"noopener noreferrer"[39m
+                [33mtarget[39m=[32m"_blank"[39m
+              [36m>[39m
+                [0mORCID[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[39m
+                [33mrel[39m=[32m"noopener noreferrer"[39m
+                [33mtarget[39m=[32m"_blank"[39m
+              [36m>[39m
+                [0mLinkedIn[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"/about"[39m
+              [36m>[39m
+                [0mLearn More About Dr. Aidoo-Frimpong →[0m
+              [36m</a>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+    [36m<section[39m
+      [33maria-labelledby[39m=[32m"team-heading"[39m
+      [33mclass[39m=[32m"page-section page-section--alt"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"section-heading"[39m
+          [33mid[39m=[32m"team-heading"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"section-heading__accent"[39m
+          [36m/>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"section-heading__title"[39m
+          [36m>[39m
+            [0mMeet the Lab[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"section-heading__subtitle"[39m
+          [36m>[39m
+            [0mConnect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_teamGroup_8d3064"[39m
+        [36m>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+          [36m>[39m
+            [0mPrincipal Investigator[0m
+          [36m</h2>[39m
+          [36m<div[39m
+            [33mclass[39m...
+[90m [2m❯[22m Object.getElementError node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/__tests__/team.test.tsx:[2m9:14[22m[39m
+    [90m  7| [39m    [34mrender[39m([33m<[39m[33mTeamPage[39m [33m/[39m[33m>[39m)[33m;[39m
+    [90m  8| [39m    [34mexpect[39m(
+    [90m  9| [39m      screen.getByRole('heading', { level: 1, name: 'The THRIVE Team' …
+    [90m   | [39m             [31m^[39m
+    [90m 10| [39m    )[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+    [90m 11| [39m  })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/__tests__/team.test.tsx[2m > [22mTeam Page[2m > [22mrenders lab members awaiting documents
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find an element with the text: Winfred Kofi Mensa. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"_hero_8d3064"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroKicker_8d3064"[39m
+        [36m>[39m
+          [0mOur People[0m
+        [36m</p>[39m
+        [36m<h1[39m
+          [33mclass[39m=[32m"_heroTitle_8d3064"[39m
+        [36m>[39m
+          [0mThe THRIVE Lab Team[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+        [36m>[39m
+          [0mThe THRIVE Lab brings together faculty, trainees, research staff, collaborators, and community partners whose collective expertise spans implementation science, health equity, community-engaged research, digital health, prevention science, and intervention development.[0m
+        [36m</p>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+        [36m>[39m
+          [0mScientific collaboration and mentorship are central to the laboratory’s work.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+    [36m<section[39m
+      [33maria-labelledby[39m=[32m"director-heading"[39m
+      [33mclass[39m=[32m"page-section"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"section-heading"[39m
+          [33mid[39m=[32m"director-heading"[39m
+        [36m>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"section-heading__label"[39m
+          [36m>[39m
+            [0mLeadership[0m
+          [36m</p>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"section-heading__accent"[39m
+          [36m/>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"section-heading__title"[39m
+          [36m>[39m
+            [0mLab Director[0m
+          [36m</h2>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_directorCard_8d3064"[39m
+          [33mdata-animate[39m=[32m"fade"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_directorPhotoWrap_8d3064"[39m
+          [36m>[39m
+            [36m<img[39m
+              [33malt[39m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[39m
+              [33mclass[39m=[32m"_directorPhoto_8d3064"[39m
+              [33msrc[39m=[32m"/images/members/dr-aidoo-frimpong.png"[39m
+            [36m/>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_directorInfo_8d3064"[39m
+          [36m>[39m
+            [36m<h3[39m
+              [33mclass[39m=[32m"_directorName_8d3064"[39m
+            [36m>[39m
+              [0mGloria Aidoo-Frimpong, PhD, MPH, MA[0m
+            [36m</h3>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorRole_8d3064"[39m
+            [36m>[39m
+              [0mFounder & Director, The THRIVE Lab @ VCU[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+            [36m>[39m
+              [0mAssistant Professor, Department of Social and Behavioral Sciences[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+            [36m>[39m
+              [0mVirginia Commonwealth University School of Public Health[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorBio_8d3064"[39m
+            [36m>[39m
+              [0mDr. Gloria Aidoo-Frimpong is the founder and director of The THRIVE Lab. She is an assistant professor in the Department of Social and Behavioural Sciences at the Virginia Commonwealth University School of Public Health. Her research focuses on global HIV prevention and care, immigrant and refugee health, health disparities, and implementation science. She earned her PhD from the University at Buffalo and an MPH and MA from Ohio University, and completed a T32 NIMH postdoctoral fellowship at the Center for Interdisciplinary Research on AIDS at Yale University.[0m
+            [36m</p>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_directorLinks_8d3064"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"https://orcid.org/0000-0002-1413-5658"[39m
+                [33mrel[39m=[32m"noopener noreferrer"[39m
+                [33mtarget[39m=[32m"_blank"[39m
+              [36m>[39m
+                [0mORCID[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[39m
+                [33mrel[39m=[32m"noopener noreferrer"[39m
+                [33mtarget[39m=[32m"_blank"[39m
+              [36m>[39m
+                [0mLinkedIn[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"/about"[39m
+              [36m>[39m
+                [0mLearn More About Dr. Aidoo-Frimpong →[0m
+              [36m</a>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+    [36m<section[39m
+      [33maria-labelledby[39m=[32m"team-heading"[39m
+      [33mclass[39m=[32m"page-section page-section--alt"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"section-heading"[39m
+          [33mid[39m=[32m"team-heading"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"section-heading__accent"[39m
+          [36m/>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"section-heading__title"[39m
+          [36m>[39m
+            [0mMeet the Lab[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"section-heading__subtitle"[39m
+          [36m>[39m
+            [0mConnect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_teamGroup_8d3064"[39m
+        [36m>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+          [36m>[39m
+            [0mPrincipal Investigator[0m
+          [36m</h2>[39m
+          [36m<div[39m
+            [33mclass[39m...
+[90m [2m❯[22m Object.getElementError node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/__tests__/team.test.tsx:[2m61:19[22m[39m
+    [90m 59| [39m  [34mit[39m([32m'renders lab members awaiting documents'[39m[33m,[39m () [33m=>[39m {
+    [90m 60| [39m    [34mrender[39m([33m<[39m[33mTeamPage[39m [33m/[39m[33m>[39m)[33m;[39m
+    [90m 61| [39m    [34mexpect[39m(screen[33m.[39m[34mgetByText[39m([32m'Winfred Kofi Mensa'[39m))[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+    [90m   | [39m                  [31m^[39m
+    [90m 62| [39m    expect(screen.getByText('Yaa Adutwumwaa Obeng')).toBeInTheDocument…
+    [90m 63| [39m    expect(screen.getByText('Abass Tando Abubakar')).toBeInTheDocument…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/__tests__/team.test.tsx[2m > [22mTeam Page[2m > [22mrenders the training and mentorship section
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find an accessible element with the role "link" and name "Interested in Joining THRIVE? →"
+
+Here are the accessible roles:
+
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_heroKicker_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__label"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_directorRole_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_directorBio_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__subtitle"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_title_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_bio_5d1644"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__label"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__subtitle"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberRole_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberInstitution_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberRole_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberInstitution_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberRole_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"_pastMemberInstitution_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__label"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"section-heading__subtitle"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "The THRIVE Lab Team":
+  [36m<h1[39m
+    [33mclass[39m=[32m"_heroTitle_8d3064"[39m
+  [36m/>[39m
+
+  Name "Lab Director":
+  [36m<h2[39m
+    [33mclass[39m=[32m"section-heading__title"[39m
+  [36m/>[39m
+
+  Name "Gloria Aidoo-Frimpong, PhD, MPH, MA":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_directorName_8d3064"[39m
+  [36m/>[39m
+
+  Name "Meet the Lab":
+  [36m<h2[39m
+    [33mclass[39m=[32m"section-heading__title"[39m
+  [36m/>[39m
+
+  Name "Principal Investigator":
+  [36m<h2[39m
+    [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+  [36m/>[39m
+
+  Name "Dr. Gloria Aidoo-Frimpong":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Graduate Students":
+  [36m<h2[39m
+    [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+  [36m/>[39m
+
+  Name "Osman Abdul-Fatawu Iddrisu":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Lab Members":
+  [36m<h2[39m
+    [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+  [36m/>[39m
+
+  Name "Winfred Kofi Mensah":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Yaa Adutwumwaa Obeng":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Abass Tando Abubakar":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Senam Aku Biddah":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Angela":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Brian":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Dorcas Rama Adom-Odoi":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Maame Araba Oduro":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Daniel Selase Anyidoho":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Affiliates & Collaborators":
+  [36m<h2[39m
+    [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+  [36m/>[39m
+
+  Name "Ebenezer Asare":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_name_5d1644"[39m
+  [36m/>[39m
+
+  Name "Past Members":
+  [36m<h2[39m
+    [33mclass[39m=[32m"section-heading__title"[39m
+  [36m/>[39m
+
+  Name "Dr. Mehreen Arif":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_pastMemberName_8d3064"[39m
+  [36m/>[39m
+
+  Name "Sarah Hassan":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_pastMemberName_8d3064"[39m
+  [36m/>[39m
+
+  Name "Kento Carrera":
+  [36m<h3[39m
+    [33mclass[39m=[32m"_pastMemberName_8d3064"[39m
+  [36m/>[39m
+
+  Name "Developing the Next Generation of Scholars":
+  [36m<h2[39m
+    [33mclass[39m=[32m"section-heading__title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Leadership Lab Director":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"director-heading"[39m
+    [33mclass[39m=[32m"page-section"[39m
+  [36m/>[39m
+
+  Name "Meet the Lab Connect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"team-heading"[39m
+    [33mclass[39m=[32m"page-section page-section--alt"[39m
+  [36m/>[39m
+
+  Name "Lab Alumni Past Members We are grateful to these colleagues for their contributions to The THRIVE Lab during its founding years at the University at Buffalo.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"past-members-heading"[39m
+    [33mclass[39m=[32m"page-section"[39m
+  [36m/>[39m
+
+  Name "Training & Mentorship Developing the Next Generation of Scholars Training is embedded within The THRIVE Lab’s research enterprise. Students and emerging scholars participate in substantive scientific work while developing expertise in research design, implementation science, community-engaged methods, intervention development, analysis, dissemination, and scientific writing.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"training-heading"[39m
+    [33mclass[39m=[32m"page-section"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  img:
+
+  Name "Photo of Dr. Gloria Aidoo-Frimpong":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[39m
+    [33mclass[39m=[32m"_directorPhoto_8d3064"[39m
+    [33msrc[39m=[32m"/images/members/dr-aidoo-frimpong.png"[39m
+  [36m/>[39m
+
+  Name "Photo of Dr. Gloria Aidoo-Frimpong":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/dr-aidoo-frimpong.png"[39m
+  [36m/>[39m
+
+  Name "Photo of Osman Abdul-Fatawu Iddrisu":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Osman Abdul-Fatawu Iddrisu"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/osman.jpg"[39m
+  [36m/>[39m
+
+  Name "Photo of Winfred Kofi Mensah":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Winfred Kofi Mensah"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/winfred.jpg"[39m
+  [36m/>[39m
+
+  Name "Photo of Yaa Adutwumwaa Obeng":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Yaa Adutwumwaa Obeng"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/obeng.jpg"[39m
+  [36m/>[39m
+
+  Name "Photo of Dorcas Rama Adom-Odoi":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Dorcas Rama Adom-Odoi"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/dorcas.jpg"[39m
+  [36m/>[39m
+
+  Name "Photo of Maame Araba Oduro":
+  [36m<img[39m
+    [33malt[39m=[32m"Photo of Maame Araba Oduro"[39m
+    [33mclass[39m=[32m"_photo_5d1644"[39m
+    [33msrc[39m=[32m"/images/members/maame-araba.png"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "ORCID":
+  [36m<a[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"https://orcid.org/0000-0002-1413-5658"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "LinkedIn":
+  [36m<a[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Learn More About Dr. Aidoo-Frimpong →":
+  [36m<a[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"/about"[39m
+  [36m/>[39m
+
+  Name "Dr. Gloria Aidoo-Frimpong's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dr. Gloria Aidoo-Frimpong's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0000-0002-1413-5658"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Dr. Gloria Aidoo-Frimpong's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dr. Gloria Aidoo-Frimpong's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Osman Abdul-Fatawu Iddrisu's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Osman Abdul-Fatawu Iddrisu's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0009-4816-7233"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Osman Abdul-Fatawu Iddrisu's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Osman Abdul-Fatawu Iddrisu's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"http://www.linkedin.com/in/osman-abdul-fatawu-iddrisu-mphil-msc-bsc-48a81334a"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Winfred Kofi Mensah's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Winfred Kofi Mensah's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0004-1184-6973"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Winfred Kofi Mensah's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Winfred Kofi Mensah's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/winfred-mensah-kofi-645080126"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Yaa Adutwumwaa Obeng's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Yaa Adutwumwaa Obeng's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0002-0465-5816"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Yaa Adutwumwaa Obeng's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Yaa Adutwumwaa Obeng's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://gh.linkedin.com/in/yaaadutwumwaa"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Abass Tando Abubakar's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Abass Tando Abubakar's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0001-5888-0237"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Abass Tando Abubakar's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Abass Tando Abubakar's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://gh.linkedin.com/in/abasabu"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Dorcas Rama Adom-Odoi's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dorcas Rama Adom-Odoi's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0005-8014-0656"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Dorcas Rama Adom-Odoi's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dorcas Rama Adom-Odoi's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/dorcasama/"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Maame Araba Oduro's ORCID profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Maame Araba Oduro's ORCID profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://orcid.org/0009-0006-6616-6320"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Maame Araba Oduro's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Maame Araba Oduro's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/maame-araba-oduro-mbchb-mph-1166a819a/"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Daniel Selase Anyidoho's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Daniel Selase Anyidoho's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"_link_5d1644"[39m
+    [33mhref[39m=[32m"https://gh.linkedin.com/in/dsanyidoho"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Dr. Mehreen Arif's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Dr. Mehreen Arif's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/dr-mehreen-arif-phd-mph-631b36139"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Kento Carrera's LinkedIn profile (opens in new tab)":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Kento Carrera's LinkedIn profile (opens in new tab)"[39m
+    [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+    [33mhref[39m=[32m"https://www.linkedin.com/in/kento-yoshida-carrera-257b69292"[39m
+    [33mrel[39m=[32m"noopener noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Interested in Joining The THRIVE Lab? →":
+  [36m<a[39m
+    [33mclass[39m=[32m"btn btn--gold"[39m
+    [33mhref[39m=[32m"/contact"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  article:
+
+  Name "Profile: Dr. Gloria Aidoo-Frimpong":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Dr. Gloria Aidoo-Frimpong"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Osman Abdul-Fatawu Iddrisu":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Osman Abdul-Fatawu Iddrisu"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Winfred Kofi Mensah":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Winfred Kofi Mensah"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Yaa Adutwumwaa Obeng":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Yaa Adutwumwaa Obeng"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Abass Tando Abubakar":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Abass Tando Abubakar"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Senam Aku Biddah":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Senam Aku Biddah"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Angela":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Angela"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Brian":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Brian"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Dorcas Rama Adom-Odoi":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Dorcas Rama Adom-Odoi"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Maame Araba Oduro":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Maame Araba Oduro"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Daniel Selase Anyidoho":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Daniel Selase Anyidoho"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  Name "Profile: Ebenezer Asare":
+  [36m<article[39m
+    [33maria-label[39m=[32m"Profile: Ebenezer Asare"[39m
+    [33mclass[39m=[32m"_card_5d1644"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  list:
+
+  Name "":
+  [36m<ul[39m
+    [33mclass[39m=[32m"_pastMembersList_8d3064"[39m
+    [33mrole[39m=[32m"list"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  listitem:
+
+  Name "":
+  [36m<li[39m
+    [33mclass[39m=[32m"_pastMemberCard_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<li[39m
+    [33mclass[39m=[32m"_pastMemberCard_8d3064"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<li[39m
+    [33mclass[39m=[32m"_pastMemberCard_8d3064"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"_hero_8d3064"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroKicker_8d3064"[39m
+        [36m>[39m
+          [0mOur People[0m
+        [36m</p>[39m
+        [36m<h1[39m
+          [33mclass[39m=[32m"_heroTitle_8d3064"[39m
+        [36m>[39m
+          [0mThe THRIVE Lab Team[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+        [36m>[39m
+          [0mThe THRIVE Lab brings together faculty, trainees, research staff, collaborators, and community partners whose collective expertise spans implementation science, health equity, community-engaged research, digital health, prevention science, and intervention development.[0m
+        [36m</p>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"_heroSubtitle_8d3064"[39m
+        [36m>[39m
+          [0mScientific collaboration and mentorship are central to the laboratory’s work.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+    [36m<section[39m
+      [33maria-labelledby[39m=[32m"director-heading"[39m
+      [33mclass[39m=[32m"page-section"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"section-heading"[39m
+          [33mid[39m=[32m"director-heading"[39m
+        [36m>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"section-heading__label"[39m
+          [36m>[39m
+            [0mLeadership[0m
+          [36m</p>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"section-heading__accent"[39m
+          [36m/>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"section-heading__title"[39m
+          [36m>[39m
+            [0mLab Director[0m
+          [36m</h2>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_directorCard_8d3064"[39m
+          [33mdata-animate[39m=[32m"fade"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_directorPhotoWrap_8d3064"[39m
+          [36m>[39m
+            [36m<img[39m
+              [33malt[39m=[32m"Photo of Dr. Gloria Aidoo-Frimpong"[39m
+              [33mclass[39m=[32m"_directorPhoto_8d3064"[39m
+              [33msrc[39m=[32m"/images/members/dr-aidoo-frimpong.png"[39m
+            [36m/>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_directorInfo_8d3064"[39m
+          [36m>[39m
+            [36m<h3[39m
+              [33mclass[39m=[32m"_directorName_8d3064"[39m
+            [36m>[39m
+              [0mGloria Aidoo-Frimpong, PhD, MPH, MA[0m
+            [36m</h3>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorRole_8d3064"[39m
+            [36m>[39m
+              [0mFounder & Director, The THRIVE Lab @ VCU[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+            [36m>[39m
+              [0mAssistant Professor, Department of Social and Behavioral Sciences[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorAffiliation_8d3064"[39m
+            [36m>[39m
+              [0mVirginia Commonwealth University School of Public Health[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_directorBio_8d3064"[39m
+            [36m>[39m
+              [0mDr. Gloria Aidoo-Frimpong is the founder and director of The THRIVE Lab. She is an assistant professor in the Department of Social and Behavioural Sciences at the Virginia Commonwealth University School of Public Health. Her research focuses on global HIV prevention and care, immigrant and refugee health, health disparities, and implementation science. She earned her PhD from the University at Buffalo and an MPH and MA from Ohio University, and completed a T32 NIMH postdoctoral fellowship at the Center for Interdisciplinary Research on AIDS at Yale University.[0m
+            [36m</p>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_directorLinks_8d3064"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"https://orcid.org/0000-0002-1413-5658"[39m
+                [33mrel[39m=[32m"noopener noreferrer"[39m
+                [33mtarget[39m=[32m"_blank"[39m
+              [36m>[39m
+                [0mORCID[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"https://www.linkedin.com/in/gloria-aidoo-frimpong-phd-mph-ma-b2a42460"[39m
+                [33mrel[39m=[32m"noopener noreferrer"[39m
+                [33mtarget[39m=[32m"_blank"[39m
+              [36m>[39m
+                [0mLinkedIn[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"btn btn--ghost btn--small"[39m
+                [33mhref[39m=[32m"/about"[39m
+              [36m>[39m
+                [0mLearn More About Dr. Aidoo-Frimpong →[0m
+              [36m</a>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+    [36m<section[39m
+      [33maria-labelledby[39m=[32m"team-heading"[39m
+      [33mclass[39m=[32m"page-section page-section--alt"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"container"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"section-heading"[39m
+          [33mid[39m=[32m"team-heading"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"section-heading__accent"[39m
+          [36m/>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"section-heading__title"[39m
+          [36m>[39m
+            [0mMeet the Lab[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"section-heading__subtitle"[39m
+          [36m>[39m
+            [0mConnect with team members through their ORCID and LinkedIn profiles. For all other inquiries, please use our contact form.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_teamGroup_8d3064"[39m
+        [36m>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"_roleLabel_8d3064"[39m
+          [36m>[39m
+            [0mPrincipal Investigator[0m
+          [36m</h2>[39m
+          [36m<div[39m
+            [33mclass[39m...
+[90m [2m❯[22m Object.getElementError node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/__tests__/team.test.tsx:[2m128:14[22m[39m
+    [90m126| [39m    )[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+    [90m127| [39m    [34mexpect[39m(
+    [90m128| [39m      screen.getByRole('link', { name: 'Interested in Joining THRIVE? …
+    [90m   | [39m             [31m^[39m
+    [90m129| [39m    )[33m.[39m[34mtoHaveAttribute[39m([32m'href'[39m[33m,[39m [32m'/contact'[39m)[33m;[39m
+    [90m130| [39m  })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m12 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m 12:41:58
+[2m   Duration [22m 3.61s[2m (transform 242ms, setup 329ms, collect 473ms, tests 1.08s, environment 1.30s, prepare 154ms)[22m
+

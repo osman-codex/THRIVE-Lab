@@ -1,0 +1,25 @@
+npm notice run thrive-lab-website@1.0.0 dev
+npm notice run next dev --turbopack --port 3000
+   ▲ Next.js 15.5.24 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://10.64.223.117:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.2s
+ GET / 200 in 4165ms
+ GET / 200 in 260ms
+ ✓ Compiled /team in 340ms
+ GET /team/ 200 in 613ms
+ ✓ Compiled in 42ms
+ ✓ Compiled /team in 102ms
+ GET /team/ 200 in 493ms
+ GET / 200 in 1985ms
+ GET /team/ 200 in 439ms
+ GET / 200 in 406ms
+ GET / 200 in 1332ms
+ ○ Compiling /funding ...
+ ✓ Compiled /funding in 2.5s
+ GET /funding/ 200 in 2953ms
+ GET /funding/ 200 in 626ms

@@ -1,0 +1,12 @@
+npm notice run thrive-lab-website@1.0.0 npx
+npm notice run vitest run src/__tests__/contact.test.tsx --pool=forks --poolOptions.forks.singleFork=true
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mC:/Users/iddri/OneDrive/Desktop/THRIVE Lab[39m
+
+ [32m✓[39m src/__tests__/contact.test.tsx [2m([22m[2m11 tests[22m[2m)[22m[32m 226[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+[2m   Start at [22m 12:45:14
+[2m   Duration [22m 2.44s[2m (transform 218ms, setup 282ms, collect 372ms, tests 226ms, environment 1.19s, prepare 116ms)[22m
+
